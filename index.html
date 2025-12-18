@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AnimeLab - Aprendiendo HTML, CSS y JavaScript</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <h1 class="hero-title">🧶🧶🧶Amigurumis hechos a mano con amor y dedicacion 🧶🧶🧶</h1>
+      <img src="img/ga" alt="">
+
+   <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Abrir menú">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <ul class="nav-list" id="navList">
+          <li><a href="#home" class="nav-link">Inicio</a></li>
+         
+          <li><a href="#gallery" class="nav-link">Galería</a></li>
+
+          <li><a href="#news" class="nav-link">Aclaraciones</a></li>
+          <li><a href="#contact" class="nav-link">Contacto</a></li>
+          <li><a href="#about" class="nav-link">Acerca</a></li>
+        </ul>
+      </nav>
+    
+      <div class="header-actions">
+        <button id="themeBtn" class="theme-btn" title="Cambiar tema" aria-pressed="false">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <h2 class="hero-title">Bienvenidos a Ariss promise of love 
+   
+
+      </h2>
+      <!--<img src="img/shaka arriba.png" alt="150" width="150">-->
+   <p class="hero-sub"> Aqui podras ver trabajos echos de tejido personalizables echos con <strong>amor</strong>, <strong>dedicacion</strong> y <strong>mucho cariño</strong>.</p>
+      <div class="quick-actions">
+       <!-- <button id="showHint" class="btn">Ver pista (JS)</button> -->
+      <!--  <button class="btn" onclick="document.querySelector('#gallery').scrollIntoView({behavior:'smooth'})">Ir a Galería</button>-->
+      </div>
+    </section>
+
+     
+    <section id="characters" class="container cards">
+      <h3 class="hero-title"> Demostraciones de mi trabajo</h3>
+      <div class="card-grid">
+     
+        <article class="card">
+          
+        <!-- <div class="avatar avatar-1" aria-hidden="true"></div>-->
+            <img src="assets/pingui.jpg" class="card-img" /> 
+         
+          
+        
+          <button class="btn btn-outline" data-profile="Pinguinito (Llavero)">Pinguinito (Llavero)</button>
+        </article>
+
+
+
+       <article class="card">
+        
+
+
+
+           <img src="/assets/muñeco.jpg" class="card-img" /> 
+        
+         
+          
+          <button class="btn btn-outline" data-profile="Muñequito vudú">Muñequito vudú</button>
+        </article>
+
+
+
+        <article class="card">
+            <img src="/assets/pollito.jpg" class="card-img" /> 
+          <button class="btn btn-outline" data-profile="Pollito con gorrito">Pollito con gorrito</button>
+        </article>
+
+
+
+        <article class="card ">
+          <img src="/assets/mokoko.jpg" class="card-img" /> 
+            <button class="btn btn-outline" data-profile="Junior H">Junior H</button>
+          </div>
+        </article>
+
+     
+
+
+    <section id="gallery" class="container">
+      <center><h3>Galería</h3> </center>
+     <center><p>Haz click en cualquier "tarjeta" para abrir una vista más grande.</p></center>
+      <div class="gallery-grid">
+
+        <figure class="thumb" tabindex="0" data-src="assets/goku.jpg" aria-label="Goku chiquito" onclick="openLightbox('assets/goku.png')">
+          <img src="assets/goku.jpg" alt="Goku chiquito" />
+          <figcaption>Goku
+            <img src="img/goku.jpg" alt="">
+          </figcaption>
+        </figure>
+
+
+        <figure class="thumb" tabindex="0" data-src="assets/red.jpg"  arial-label="Red bull"  onclick="openLightbox('assets/red.png')">
+          <img src="assets/red.jpg" alt="Red bull" />
+          <figcaption>Red bull
+            <img src="img/yoga 2 abajo.jpg" alt="">
+          </figcaption>
+        </figure>
+
+
+        <figure class="thumb" tabindex="0" data-src="assets/zorrito.jpg" arial-label="zorrito" onclick="openLightbox('assets/zorrito.png')">
+          <img src="assets/zorrito.jpg" alt="Zorrito" />
+          <figcaption>Zorrito
+            <img src="img/zorrito.jpg" alt="">
+          </figcaption>
+        </figure>
+
+ <figure class="thumb" tabindex="0" data-src="assets/perrito.jpg" arial-label="perrito" onclick="openLightbox('assets/perrito.png')">
+          <img src="assets/perrito.jpg" alt="Perrito" />
+          <figcaption>Perrito
+            <img src="img/perrito.jpg" alt="">
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <div class="gallery-grid">
+
+        <figure class="thumb" tabindex="0" onclick="openLightbox('assets/minion.jpg')">
+          <img src="assets/minion.jpg" class="card-img" />
+          <figcaption>Minion</figcaption>
+        </figure>
+
+
+        <figure class="thumb" tabindex="0" onclick="openLightbox('assets/coral.jpg')">
+          <img src="assets/coral.jpg" class="card-img"/>
+          <figcaption>Coraline</figcaption>
+        </figure>
+
+
+        <figure class="thumb" tabindex="0" onclick="openLightbox('assets/pulpito.jpg')">
+          <img src="assets/pulpito.jpg" class="card-img" />
+          <figcaption>Pulpito</figcaption>
+        </figure>
+
+
+        <figure class="thumb" tabindex="0" onclick="openLightbox('assets/dinosaurio.jpg')">
+          <img src="assets/dinosaurio.jpg" class="card-img" />
+          <figcaption>Dinosaurio</figcaption>
+        </figure>
+
+
+        <figure class="thumb" tabindex="0" onclick="openLightbox('assets/gatillo.jpg')">
+          <img src="assets/gatillo.jpg" class="card-img" />
+          <figcaption>Gatito</figcaption>
+        </figure>
+
+
+
+      </div>
+    </section>
+
+   
+    <section id="news" class="container">
+      <h3>Aclaraciones / Noticias</h3>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="assets/coral.jpg" alt="Noticia 1" />
+          <div class="news-body">
+            <h4>¿Se puéde de cualquier personaje?</h4>
+           <!-- <time datetime="2025-11-25">25 Noviembre 2025</time>-->
+            <p>La respuesta es si, lo puedo hacer aun que podria demorarme. ¿Por qué? Dependiendo el nivel de detalles que requiera el personaje. </p>
+            
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="assets/flores.jpg" alt="Noticia 2" />
+          <div class="news-body">
+            <h4>¿Puéde venderlas por variedad?</h4>
+           
+            <p>Si, claro que puedo, usted me dice cuales y las entrego en la más prevedad posible. </p>
+           
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="assets/llave.jpg" alt="Noticia 3" />
+          <div class="news-body">
+            <h4>¿Hace llaveros?</h4>
+
+            <p>Si, claro que puedo hacer llaveros, para parejas o individuales, usted me dice cuales y los entrego en la más prevedad posible. </p>
+           
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="assets/dinner.jpg" alt="Noticia 4" />
+          <div class="news-body">
+            <h4>¿Manera de pago?</h4>
+           
+            <p>De preferencia en efectivo, aun que tambien puedo aceptar transferencias bancarias. </p>
+           
+          </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+     
+    <section id="contact" class="container">
+      <h3>Contactanos en:</h3>
+    <div class="contact-boxes">
+
+  <div class="contact-card instagram">
+    <h4>📸 Instagram</h4>
+    <a href="https://www.instagram.com/ariss_promise_of_love?igsh=NG84MGtzY3Rid2g3" target="_blank">
+      @ariss_promise_of_love
+    </a>
+  </div>
+
+  <div class="contact-card whatsapp">
+    <h4>💬 WhatsApp</h4>
+    <a href="https://wa.me/525643323930" target="_blank">
+      +52 564 332 3930
+    </a>
+  </div>
+
+</div>
+
+
+        
+       
+
+    <section id="about" class="container about-section">
+    <!--  <h3>Acerca de AnimeLab</h3>
+      <button class="btn btn-outline" id="aboutToggle">Mostrar Créditos</button>
+      <div id="aboutContent" class="about-content" hidden>
+        <p><strong>Proyecto:</strong> Mejorando un sitio Web dinámico</p>
+        <p><strong>Alumno:</strong> I.S.C EMMANUEL DE ATOCHA PEREZ OJEDA</p>
+        <p><strong>Asignatura:</strong> Desarrollo Web — TTD-4A</p>
+        <p>Descripción: Implementación y mejora de frontend con HTML, CSS y JavaScript.</p>
+      </div>
+    </section><|/cursor|>
+  </main>
+
+  <!--<footer class="site-footer container">
+    <p>Permisos y Seguridad</p>
+    <button class="btn btn-outline">Permiso y Seguridad</button>
+  <p class="small">Abre el proyecto en Visual Studio Code para editar los archivos en /css, /js y /assets.</p>-->
+    <!--<div class="footer-row">
+
+    
+        <a href="#" class="social" aria-label="Instagram">📸</a>
+        <a href="#" class="social" aria-label="YouTube">▶️</a>
+        <a href="#" class="social" aria-label="Facebook">📘</a>
+        <a href="#" class="social" aria-label="X">✖️</a>
+      </div>-->
+
+      <div class="audio-player">
+        <button id="audioToggle" class="btn-outline" aria-pressed="false">🔊</button>
+        <button id="audioMute" class="btn-outline" aria-pressed="false">🔇</button>
+        <input id="audioVol" type="range" min="0" max="1" step="0.01" value="0.6" />
+        <audio id="bgAudio" preload="none" loop>
+          <source src="music/audio0002.mp3" type="audio/mpeg">
+      
+        </audio>
+
+
+
+     <script>
+  const audio = document.getElementById("bgAudio");
+
+  function activarAudio() {
+    audio.volume = 0.6;
+    audio.play().catch(() => {});
+    document.removeEventListener("click", activarAudio);
+  }
+
+  document.addEventListener("click", activarAudio);
+</script>
+
+
+
+
+<script>
+  const btnToggle = document.getElementById("audioToggle");
+  const btnMute = document.getElementById("audioMute");
+
+  btnToggle.addEventListener("click", () => {
+    if (audio.paused) {
+      audio.play();
+      btnToggle.textContent = "🔊";
+    } else {
+      audio.pause();
+      btnToggle.textContent = "⏸️";
+    }
+  });
+
+  btnMute.addEventListener("click", () => {
+    audio.muted = !audio.muted;
+    btnMute.textContent = audio.muted ? "🔈" : "🔇";
+  });
+</script>
+
+
+
+      </div>
+    </div>
+
+    <p id="copyright"></p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" onclick="closeLightbox(event)">
+    <img id="lightboxImg" alt="Vista ampliada" />
+    <button class="lightbox-close" onclick="closeLightbox({target:{id:'lightbox'}})" aria-label="Cerrar">✖</button>
+  </div>
+
+  <!-- MODAL PERFIL -->
+  <div id="profileModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-inner" role="document">
+      <button class="modal-close" id="profileClose" aria-label="Cerrar">✖</button>
+      <div id="profileContent"></div>
+    </div>
+  </div>
+
+  <!-- MODAL NEWS -->
+  <div id="newsModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-inner" role="document">
+      <button class="modal-close" id="newsClose" aria-label="Cerrar">✖</button>
+      <div id="newsContent"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+
+    <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" onclick="closeLightbox(event)">
+    <img id="lightboxImg" alt="Vista ampliada" />
+    <button class="lightbox-close" onclick="closeLightbox({target:{id:'lightbox'}})" aria-label="Cerrar">✖</button>
+  </div>
+
+  <!-- MODAL PERFIL -->
+  <div id="profileModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    ...
+  </div>
+
+  <!-- MODAL NEWS -->
+  <div id="newsModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    ...
+  </div>
+
+    <!-- MODAL IMAGEN (TARJETAS) -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <span class="cerrar">&times;</span>
+    <img class="modal-img" id="modalImg" alt="Imagen ampliada">
+    <div class="modal-texto">Demostraciones</div>
+  </div>
+
+  <script>
+  const modal = document.getElementById("modal");
+  const modalImg = modal.querySelector(".modal-img");
+  const modalText = modal.querySelector(".modal-texto");
+  const cerrar = modal.querySelector(".cerrar");
+
+  // Todas las imágenes clickeables
+  document.querySelectorAll(".card-img, .thumb img").forEach(img => {
+    img.addEventListener("click", () => {
+      modal.classList.add("activo");
+      modalImg.src = img.src;
+
+      // Texto debajo (opcional)
+      const texto = img.closest(".thumb")?.querySelector("p")?.innerText;
+      modalText.textContent = texto || "Demostraciones";
+    });
+  });
+
+  // Cerrar con botón
+  cerrar.addEventListener("click", () => {
+    modal.classList.remove("activo");
+  });
+
+  // Cerrar al hacer click fuera de la imagen
+  modal.addEventListener("click", e => {
+    if (e.target === modal) {
+      modal.classList.remove("activo");
+    }
+  });
+
+  // Cerrar con ESC
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      modal.classList.remove("activo");
+    }
+  });
+</script>
+
+
+
+</body>
+</html>
